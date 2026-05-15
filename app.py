@@ -55,5 +55,15 @@ with gr.Blocks(title="ollama-study-bot") as app:
         fiche_btn = gr.Button("Générer la fiche")
         fiche_output = gr.Textbox(label="Fiche générée", lines=20)
         fiche_btn.click(make_fiche, outputs=fiche_output)
+    with gr.Blocks(title="ollama-study-bot", theme=gr.themes.Soft()) as app:
+    gr.Markdown("""
+    # 📚 ollama-study-bot
+    > Assistant de révision 100% local — Powered by Mistral + FAISS
+    
+    **Comment utiliser :**
+    1. 📄 Upload ton cours PDF
+    2. 💬 Pose tes questions
+    3. 📝 Génère un QCM ou une fiche
+    """)
 
 app.launch()
